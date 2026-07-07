@@ -1,0 +1,19 @@
+John Doe
+Software Engineer
+
+Summary:
+Experienced software engineer with 4 years of experience building
+data-driven applications. Skilled in Python, Django, and REST API
+development. Strong background in machine learning and data analysis
+using pandas and scikit-learn. Familiar with TensorFlow for deep
+learning projects. Comfortable working with Git, Docker, and AWS.
+Known for strong communication and teamwork skills.
+
+Experience:
+- Built and deployed ML-powered recommendation systems using Python and TensorFlow.
+- Designed REST APIs with Django and Flask for internal tools.
+- Automated data pipelines using pandas and SQL.
+- Collaborated with cross-functional teams in an Agile/Scrum environment.
+
+Education:
+B.Tech in Computer Science

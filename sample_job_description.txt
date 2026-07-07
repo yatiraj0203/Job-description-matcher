@@ -1,0 +1,17 @@
+Job Title: Machine Learning Engineer
+
+We are looking for a Machine Learning Engineer with strong Python skills
+to join our AI team. The ideal candidate has experience with:
+
+- Machine learning and deep learning (TensorFlow or PyTorch)
+- Natural language processing (NLP)
+- Building and consuming REST APIs (Django or FastAPI)
+- Cloud deployment experience, especially AWS
+- Containerization using Docker and orchestration with Kubernetes
+- Strong communication skills and ability to work in an Agile team
+
+Nice to have:
+- Experience with Hugging Face Transformers
+- Familiarity with CI/CD pipelines
+
+Education: Bachelor's or Master's degree in Computer Science or related field.
